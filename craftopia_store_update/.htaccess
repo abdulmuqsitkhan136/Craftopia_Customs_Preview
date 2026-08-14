@@ -1,0 +1,3 @@
+# Make index.html the main file for this site (Craftopia Customs).
+# Falls back to index.php if index.html is ever missing.
+DirectoryIndex index.html index.php
